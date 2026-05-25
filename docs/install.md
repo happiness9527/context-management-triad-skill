@@ -11,13 +11,11 @@
 
 ```text
 Please install the Context Management Triad skill from this repository:
-https://github.com/YOUR_NAME/context-management-triad-skill
+https://github.com/happiness9527/context-management-triad-skill
 
 Keep the skill folder name as context-management-triad.
 After installing, show me where SKILL.md was placed.
 ```
-
-Replace `YOUR_NAME` after publishing.
 
 ## Verify Installation
 

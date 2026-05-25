@@ -83,17 +83,21 @@ AI 修改了课程规划器并说已经完成，但我不确定验证到了哪�
 
 复制完成后，重新开启一个 agent session，并要求它使用 `$context-management-triad`。
 
+## Demo 截图
+
+这个公开 demo 只使用虚构项目内容：
+
+![上下文管理三板斧 demo](demo/context-management-triad-demo.svg)
+
 ## 让 AI Agent 帮你安装
 
 ```text
 请从这个仓库安装 Context Management Triad 本地 Skill：
-https://github.com/YOUR_NAME/context-management-triad-skill
+https://github.com/happiness9527/context-management-triad-skill
 
 请保持 skill 目录名为 context-management-triad。
 安装完成后告诉我 SKILL.md 被放在哪里。
 ```
-
-发布到 GitHub 后，把 `YOUR_NAME` 换成你的 GitHub 用户名。
 
 ## 本地检查
 

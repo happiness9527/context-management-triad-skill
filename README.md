@@ -81,17 +81,21 @@ For Codex-style local skills, the target is commonly:
 
 After copying, start a new agent session and ask it to use `$context-management-triad`.
 
+## Demo Screenshot
+
+This public demo uses only fictional project content:
+
+![Context Management Triad demo](demo/context-management-triad-demo.svg)
+
 ## Ask an AI Agent to Install It
 
 ```text
 Please install the Context Management Triad skill from this repository:
-https://github.com/YOUR_NAME/context-management-triad-skill
+https://github.com/happiness9527/context-management-triad-skill
 
 Keep the skill folder name as context-management-triad.
 After installing, show me where SKILL.md was placed.
 ```
-
-Replace `YOUR_NAME` with your GitHub username after publishing.
 
 ## Local Checks
 

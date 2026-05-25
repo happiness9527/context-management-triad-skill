@@ -49,18 +49,18 @@ A Codex skill for keeping long AI work coherent with summaries, structured memor
 
 如果你不会使用命令行，可以把整个项目文件夹交给会 GitHub 的同事，让对方按页面提示上传。
 
-如果使用命令行，在项目根目录执行下面命令。把 `YOUR_NAME` 替换成你的 GitHub 用户名：
+如果使用命令行，在项目根目录执行下面命令：
 
 ```bash
 git branch -M main
-git remote add origin git@github.com:YOUR_NAME/context-management-triad-skill.git
+git remote add origin git@github.com:happiness9527/context-management-triad-skill.git
 git push -u origin main
 ```
 
 如果你使用 HTTPS 地址，则 remote 可能长这样：
 
 ```bash
-git remote add origin https://github.com/YOUR_NAME/context-management-triad-skill.git
+git remote add origin https://github.com/happiness9527/context-management-triad-skill.git
 ```
 
 注意：第一次 push 前，确认你真的想把这些文件公开发布。

@@ -28,6 +28,7 @@ TEXT_SUFFIXES = {
     ".yml",
     ".txt",
     ".gitignore",
+    ".svg",
 }
 
 RISK_PATTERNS = [
