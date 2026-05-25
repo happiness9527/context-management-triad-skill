@@ -1,4 +1,4 @@
-# GitHub 发布指南：发布 Context Management Triad Skill
+# GitHub 发布指南：发布 ContextLine Skill
 
 这份指南面向不熟悉 GitHub 的产品经理。目标是把本地项目发布成一个公开 GitHub 仓库，并发布第一个版本 `v0.1.0`。
 
@@ -18,8 +18,8 @@
 可以让技术同事或 AI Agent 在项目根目录运行：
 
 ```bash
-python3 context-management-triad/scripts/doctor.py
-python3 -m py_compile context-management-triad/scripts/*.py
+python3 contextline/scripts/doctor.py
+python3 -m py_compile contextline/scripts/*.py
 git diff --check
 ```
 
@@ -31,13 +31,13 @@ git diff --check
 4. Repository name 填：
 
 ```text
-context-management-triad-skill
+contextline-skill
 ```
 
 5. Description 建议填写：
 
 ```text
-A Codex skill for keeping long AI work coherent with summaries, structured memory, and proactive clarification.
+A Codex skill for keeping long AI work on track with summaries, structured memory, and timely clarification.
 ```
 
 6. Visibility 选择 `Public`。
@@ -53,14 +53,14 @@ A Codex skill for keeping long AI work coherent with summaries, structured memor
 
 ```bash
 git branch -M main
-git remote add origin git@github.com:happiness9527/context-management-triad-skill.git
+git remote add origin git@github.com:happiness9527/contextline-skill.git
 git push -u origin main
 ```
 
 如果你使用 HTTPS 地址，则 remote 可能长这样：
 
 ```bash
-git remote add origin https://github.com/happiness9527/context-management-triad-skill.git
+git remote add origin https://github.com/happiness9527/contextline-skill.git
 ```
 
 注意：第一次 push 前，确认你真的想把这些文件公开发布。
@@ -72,7 +72,7 @@ git remote add origin https://github.com/happiness9527/context-management-triad-
 Description 填：
 
 ```text
-A Codex skill for keeping long AI work coherent with summaries, structured memory, and proactive clarification.
+A Codex skill for keeping long AI work on track with summaries, structured memory, and timely clarification.
 ```
 
 Website 可以先留空。
@@ -115,10 +115,10 @@ Release notes 可以复制：
 ```markdown
 ## v0.1.0 - Initial public release
 
-First public release of Context Management Triad.
+First public release of ContextLine.
 
 ### Included
-- Core `context-management-triad` Codex skill
+- Core `contextline` Codex skill
 - Context summarization workflow
 - Structured memory schema
 - Proactive clarification rules
@@ -144,7 +144,7 @@ First public release of Context Management Triad.
 
 - README.md 能正常展示；
 - 中文 README 链接能打开；
-- `context-management-triad/SKILL.md` 存在；
+- `contextline/SKILL.md` 存在；
 - LICENSE 显示为 MIT；
 - Release 页面能看到 `v0.1.0`；
 - About 里有描述和 topics。

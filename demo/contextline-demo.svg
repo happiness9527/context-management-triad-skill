@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
-  <title id="title">Context Management Triad demo screenshot</title>
-  <desc id="desc">A fictional demo showing context summarization, structured memory, and proactive clarification.</desc>
+  <title id="title">ContextLine demo screenshot</title>
+  <desc id="desc">A fictional demo showing a long AI task kept on track with summary, memory, and clarification.</desc>
   <rect width="1200" height="720" fill="#101827"/>
   <rect x="42" y="38" width="1116" height="644" rx="24" fill="#162235" stroke="#35588f" stroke-width="2"/>
-  <text x="88" y="106" fill="#f8fafc" font-family="Inter, Arial, sans-serif" font-size="36" font-weight="700">Context Management Triad</text>
+  <text x="88" y="106" fill="#f8fafc" font-family="Inter, Arial, sans-serif" font-size="36" font-weight="700">ContextLine</text>
   <text x="88" y="146" fill="#a7b7d7" font-family="Inter, Arial, sans-serif" font-size="19">Fictional TutorFlow handoff demo</text>
 
   <rect x="86" y="196" width="318" height="378" rx="16" fill="#1f2d43" stroke="#3f6fb5" stroke-width="2"/>
@@ -40,5 +40,5 @@
   <text x="824" y="462" fill="#fef3c7" font-family="Inter, Arial, sans-serif" font-size="18">3. Which files changed?</text>
 
   <rect x="86" y="608" width="1028" height="40" rx="10" fill="#0f172a" stroke="#334155"/>
-  <text x="110" y="634" fill="#cbd5e1" font-family="Inter, Arial, sans-serif" font-size="18">Output: compact context, durable memory, narrow questions, and a safe next action.</text>
+  <text x="110" y="634" fill="#cbd5e1" font-family="Inter, Arial, sans-serif" font-size="18">Output: one clear throughline, durable memory, narrow questions, and a safe next action.</text>
 </svg>

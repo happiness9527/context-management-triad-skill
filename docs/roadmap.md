@@ -2,7 +2,7 @@
 
 ## v0.1.0
 
-- Core Context Management Triad skill
+- Core ContextLine skill
 - English and Chinese README files
 - Fictional examples for handoff, clarification, and structured memory
 - Local doctor script

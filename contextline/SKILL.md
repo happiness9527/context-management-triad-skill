@@ -1,15 +1,15 @@
 ---
-name: context-management-triad
-description: "Apply a three-part context management method for long-running, multi-turn, or ambiguity-prone AI work: lightweight context summarization, structured memory, and proactive clarification. Use when Codex needs to preserve task intent across compaction or handoff, reduce token load, recover from messy conversation history, maintain project memory, ask for missing requirements before acting, or keep implementation/debugging/review work aligned over many turns."
+name: contextline
+description: "Keep long-running, multi-turn, or ambiguity-prone AI work aligned with compact context summaries, structured memory, and timely clarification. Use when Codex needs to preserve task intent across compaction or handoff, reduce token load, recover from messy conversation history, maintain project memory, ask for missing requirements before acting, or keep implementation/debugging/review work aligned over many turns."
 ---
 
-# Context Management Triad
+# ContextLine
 
 ## Purpose
 
 Use this skill to keep long tasks coherent without dragging the full conversation forward. Convert the active context into a compact working state, store durable facts in structure, and clarify gaps before guessing.
 
-The method has three moves:
+Follow this workflow:
 
 1. Context summarization: extract core dialogue information and reduce token cost.
 2. Structured memory: store key information in structured form for accurate recall over long history.

@@ -1,8 +1,8 @@
 # How It Works
 
-Context Management Triad turns long AI work into a small working state.
+ContextLine turns long AI work into a small working state.
 
-## 1. Context Summarization
+## Context Summarization
 
 The agent extracts only the active task state:
 
@@ -16,7 +16,7 @@ The agent extracts only the active task state:
 
 This reduces context load and prevents old discussion from dominating the next step.
 
-## 2. Structured Memory
+## Structured Memory
 
 The agent stores durable facts in sections instead of long prose.
 
@@ -31,7 +31,7 @@ Good memory separates:
 
 This keeps the next agent from treating guesses as facts.
 
-## 3. Proactive Clarification
+## Proactive Clarification
 
 The agent asks before acting when missing information changes the outcome or risk.
 

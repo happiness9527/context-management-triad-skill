@@ -9,7 +9,7 @@ The user asks the AI to "clean up the customer import flow" but does not say whe
 ## User Request
 
 ```text
-Use Context Management Triad before changing the SoloCRM import behavior.
+Use ContextLine before changing the SoloCRM import behavior.
 ```
 
 ## Expected Output

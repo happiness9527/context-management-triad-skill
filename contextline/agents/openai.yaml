@@ -1,0 +1,4 @@
+interface:
+  display_name: "ContextLine"
+  short_description: "守住长对话上下文主线、交接状态和关键澄清"
+  default_prompt: "Use $contextline to keep this long task on track with compact summaries, structured memory, and timely clarification."

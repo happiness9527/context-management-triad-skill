@@ -1,6 +1,6 @@
 # Contributing
 
-Thanks for helping improve Context Management Triad.
+Thanks for helping improve ContextLine.
 
 ## Scope
 
@@ -19,8 +19,8 @@ Good contributions include:
 Run:
 
 ```bash
-python3 context-management-triad/scripts/doctor.py
-python3 -m py_compile context-management-triad/scripts/*.py
+python3 contextline/scripts/doctor.py
+python3 -m py_compile contextline/scripts/*.py
 git diff --check
 ```
 

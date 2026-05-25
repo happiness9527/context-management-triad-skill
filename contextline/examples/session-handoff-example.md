@@ -9,7 +9,7 @@ The user has been working with an AI agent for several turns. The agent says it 
 ## User Request
 
 ```text
-Use Context Management Triad to prepare a handoff for TutorFlow.
+Use ContextLine to prepare a handoff for TutorFlow.
 The AI changed the lesson planner and says it is ready, but I do not know what was verified.
 ```
 

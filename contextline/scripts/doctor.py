@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Basic repository checks for Context Management Triad."""
+"""Basic repository checks for ContextLine."""
 
 from __future__ import annotations
 
@@ -9,7 +9,7 @@ from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parents[2]
-SKILL_DIR = ROOT / "context-management-triad"
+SKILL_DIR = ROOT / "contextline"
 
 REQUIRED_FILES = [
     "README.md",
@@ -17,8 +17,8 @@ REQUIRED_FILES = [
     "LICENSE",
     ".gitignore",
     "docs/github-publish-guide.md",
-    "context-management-triad/SKILL.md",
-    "context-management-triad/agents/openai.yaml",
+    "contextline/SKILL.md",
+    "contextline/agents/openai.yaml",
 ]
 
 TEXT_SUFFIXES = {
@@ -66,8 +66,8 @@ def check_skill_frontmatter() -> None:
     text = skill_file.read_text(encoding="utf-8")
     if not text.startswith("---\n"):
         fail("SKILL.md must start with YAML frontmatter")
-    if "name: context-management-triad" not in text:
-        fail("SKILL.md frontmatter must name the skill context-management-triad")
+    if "name: contextline" not in text:
+        fail("SKILL.md frontmatter must name the skill contextline")
     if "description:" not in text:
         fail("SKILL.md frontmatter must include description")
 
@@ -94,7 +94,7 @@ def main() -> int:
     check_skill_frontmatter()
     check_no_unfinished_markers()
     check_privacy_patterns()
-    print("[OK] Context Management Triad repository checks passed")
+    print("[OK] ContextLine repository checks passed")
     return 0
 
 
